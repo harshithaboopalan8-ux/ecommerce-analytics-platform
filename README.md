@@ -1,4 +1,4 @@
-# E-Commerce Sales Intelligence Platform
+# E-Commerce Sales Intelligence Platform + GenAI Query Assistant	
 
 An end-to-end analytics project that goes from raw order data to a
 GenAI assistant that can answer business questions in plain English —
