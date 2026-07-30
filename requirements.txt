@@ -1,0 +1,26 @@
+# Core data stack
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+
+# Database
+mysql-connector-python
+
+# API / scraping
+requests
+beautifulsoup4
+
+# Cloud
+boto3
+
+# GenAI / RAG
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+anthropic
+
+# Notebook
+jupyter
