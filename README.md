@@ -117,5 +117,5 @@ the same analysis.
 ## Notes / next steps
 
 - Swap synthetic data for real Olist CSVs for a stronger portfolio piece
-- Tableau workbook (`dashboards/`) connects to `data/processed/` exports — screenshot or publish to Tableau Public and link here
+- Tableau workbook (`dashboards/`) connects to `data/processed/` exports — https://public.tableau.com/app/profile/harshitha.boopalan/viz/E-CommerceSalesIntelligenceDashboard_17860480460630/E-CommerceSalesDashboard
 - A 60–90 second demo clip of the RAG assistant answering a live question is worth adding here once recorded — recruiters watch a GIF far more often than they run the code
