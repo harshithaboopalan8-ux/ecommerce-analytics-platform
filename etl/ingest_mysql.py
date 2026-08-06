@@ -25,8 +25,8 @@ TABLE_ORDER = [
 
 def load_table(cursor, conn, table_name, csv_path):
     df = pd.read_csv(csv_path)
-    df = df.where(pd.notnull(df), None)  # NaN -> NULL
-
+    df = df.astype(object).where(pd.notnull(df), None)  # NaN -> NULL
+    
     # order_items has an auto-increment PK not in the CSV; drop if present
     cols = [c for c in df.columns if c not in ("order_item_id", "payment_id")]
     placeholders = ", ".join(["%s"] * len(cols))
