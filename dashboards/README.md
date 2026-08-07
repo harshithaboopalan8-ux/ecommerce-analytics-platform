@@ -1,6 +1,5 @@
 # Dashboards
 
-Place your Tableau workbook (.twbx) and Excel pivot workbook (.xlsx) here.
 
 
 ## E-Commerce Sales Dashboard (Tableau Public)
