@@ -1,5 +1,14 @@
 # Dashboards
 
+## E-Commerce Power BI Report
+**Power BI**: [View report PDF](./powerbi.pdf)
+
+Includes DAX measures and Power Query transformations, with data quality 
+reconciliation checks — surfaced a 21% missing-delivery-timestamp rate.
+
+- **Total Revenue** — 5.26M
+- **Average Order Value** — 876.86
+- **Revenue by Product Category** and **Revenue by Year/Quarter/Month** trend views
 
 
 ## E-Commerce Sales Dashboard (Tableau Public)
