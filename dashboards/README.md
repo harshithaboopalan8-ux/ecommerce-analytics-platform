@@ -14,6 +14,3 @@ exported by `notebooks/01_eda_and_insights.ipynb`.
   values, with a long tail of high-value outliers (same pattern flagged by the
   IQR outlier detection in the EDA notebook)
 
-- **Excel**: build a PivotTable + a Power Query refresh from the same
-  processed CSVs — use this to show a distinct skill (Power Query/PivotTables),
-  not a duplicate of the Tableau dashboard.
